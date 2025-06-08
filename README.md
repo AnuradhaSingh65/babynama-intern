@@ -36,3 +36,14 @@ After you've finished coding, please complete the following two steps.
         ![Your Screenshot Here](https://via.placeholder.com/600x400.png?text=Paste+Screenshot+of+Your+App+Here)
 
 To submit, please share the link to your finished GitHub repository with us. Good luck!
+## Live URL:
+[https://your-vercel-url.vercel.app/webinars](https://your-vercel-url.vercel.app/webinars)
+
+## Choices Made:
+Used `use client` and React state on the `/webinars` page to keep it simple and interactive without server-side logic.
+
+## Roadblock & Learning:
+I wasn't sure how to log the `id` on button click — solved it by using an inline `onClick` with an arrow function: `onClick={() => handleViewDetails(id)}`.
+
+## Screenshot:
+![Your Screenshot Here](https://via.placeholder.com/600x400.png?text=Paste+Screenshot+of+Your+App+Here)
